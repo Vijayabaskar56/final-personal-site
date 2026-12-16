@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://baskar.dev/sitemap-index.xml
