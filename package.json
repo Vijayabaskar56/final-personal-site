@@ -64,7 +64,9 @@
 		"overrides": {
 			"sharp": "^0.35.6",
 			"postcss-selector-parser@6": "^6.1.6",
-			"css-what": "^8.1.0"
+			"css-what": "^8.1.0",
+			"esbuild": "^0.28.1",
+			"astro-webmanifest>zod": "^4.6.6"
 		},
 		"onlyBuiltDependencies": [
 			"@biomejs/biome",
